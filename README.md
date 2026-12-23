@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:0f172a,100:065f46&height=200&section=header&text=Ravi%20Mali&fontSize=54&fontColor=34d399&fontAlignY=42&desc=Python%20%26%20Django%20Developer%20%E2%80%A2%20BCA%20Graduate&descSize=18&descAlignY=66&descColor=cbd5e1" alt="Ravi Mali Banner" />
+<img width="100%" src="./assets/banner.svg" alt="Ravi Mali — Python & Django Developer" />
 
 <br />
 
