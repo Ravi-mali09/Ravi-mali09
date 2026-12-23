@@ -1,105 +1,83 @@
 <div align="center">
 
-<a href="https://github.com/Ravi-mali09">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:1e3a5f&height=240&section=header&text=Ravi%20Mali&fontSize=58&fontColor=7dd3fc&animation=twinkling&fontAlignY=38&desc=Python%20%26%20Django%20Developer%20%7C%20BCA%20Graduate&descSize=20&descAlignY=60&descColor=e2e8f0" alt="Ravi Mali header" />
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:0f172a,100:065f46&height=200&section=header&text=Ravi%20Mali&fontSize=54&fontColor=34d399&fontAlignY=42&desc=Python%20%26%20Django%20Developer%20%E2%80%A2%20BCA%20Graduate&descSize=18&descAlignY=66&descColor=cbd5e1" alt="Ravi Mali Banner" />
 
-<a href="https://github.com/Ravi-mali09">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0EA5E9&center=true&vCenter=true&width=760&lines=Python+%26+Django+Developer;BCA+Graduate+%7C+Frontend+%26+UI%2FUX+Enthusiast;CanFighter+%E2%80%94+AI+Healthcare+Platform+with+Gemini+API;Building+ML+Forecasting+%26+Automation+Tools;Open+to+Internships+%26+Developer+Roles" alt="Typing SVG" />
-</a>
+<br />
 
-<br><br>
+**Building practical web applications, AI-powered tools, and clean user interfaces.**
+
+<br />
 
 <p>
-  <a href="https://www.linkedin.com/in/ravi-mali-b0572933a">
-    <img src="https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge&logo=linkedin&logoColor=7dd3fc" alt="LinkedIn" />
-  </a>
   <a href="https://ravi-mali09.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-0b1220?style=for-the-badge&logo=githubpages&logoColor=7dd3fc" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-059669?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/ravi-mali-b0572933a">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=34d399" alt="LinkedIn" />
   </a>
   <a href="mailto:rssainikapasan969@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0b1220?style=for-the-badge&logo=gmail&logoColor=7dd3fc" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Get_in_Touch-0f172a?style=for-the-badge&logo=gmail&logoColor=34d399" alt="Email" />
   </a>
+  <img src="https://img.shields.io/badge/Status-Open_to_Roles-10b981?style=for-the-badge" alt="Open to Roles" />
 </p>
 
 </div>
 
-<br>
+---
 
-## 👨‍💻 About Me
+### 💡 Overview
 
-Developer from **Kapasan, Rajasthan, India**, focused on building **Python & Django web applications**, clean **frontend interfaces**, and practical **AI / Machine Learning** tools that solve real-world problems. I built **CanFighter**, an AI-assisted cancer care platform powered by Django and the Google Gemini API, along with weather forecasting and browser automation projects.
+I am **Ravi Mali**, a **Bachelor of Computer Applications (BCA) Graduate** from Kapasan, Rajasthan, focused on backend web development with **Python & Django**, **AI API integration**, and **responsive frontend design**.
 
-I am a **Bachelor of Computer Applications (BCA) Graduate** from **R.N.T Group of Colleges, Kapasan**, and I spend my time learning modern backend engineering, API integration, and UI/UX design.
+- **Web & AI Applications:** Built **CanFighter**, a Django healthcare platform integrating the Google Gemini API for personalized routines and PDF health reports.
+- **Machine Learning & Automation:** Developed a Random Forest weather forecasting pipeline (`Scikit-learn`) and a desktop GUI WhatsApp automation tool (`Tkinter` + `Selenium`).
+- **Currently Exploring:** REST APIs with Django REST Framework, clean architecture, automated testing, and cloud deployment.
 
-- 🔭 Building **Django web applications** and clean, responsive web interfaces
-- 🤖 Integrating AI tools like the **Google Gemini API** into real-world products
-- 📚 Currently sharpening **Python, Machine Learning (Scikit-learn)**, and **Backend Engineering**
-- 🌐 Check out my live portfolio at **[ravi-mali09.github.io/portfolio](https://ravi-mali09.github.io/portfolio/)**
+---
 
-<br>
+### 🛠️ Technical Stack
 
-## 🎓 Education
+| Domain | Technologies |
+| :--- | :--- |
+| **Backend & AI** | ![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=34d399) ![Django](https://img.shields.io/badge/Django-0f172a?style=flat-square&logo=django&logoColor=34d399) ![Gemini API](https://img.shields.io/badge/Gemini_API-0f172a?style=flat-square&logo=googlegemini&logoColor=34d399) ![SQLite](https://img.shields.io/badge/SQLite-0f172a?style=flat-square&logo=sqlite&logoColor=34d399) |
+| **Frontend & UI** | ![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=34d399) ![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css3&logoColor=34d399) ![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=34d399) |
+| **ML & Automation** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0f172a?style=flat-square&logo=scikitlearn&logoColor=34d399) ![Pandas](https://img.shields.io/badge/Pandas-0f172a?style=flat-square&logo=pandas&logoColor=34d399) ![Matplotlib](https://img.shields.io/badge/Matplotlib-0f172a?style=flat-square&logo=python&logoColor=34d399) ![Selenium](https://img.shields.io/badge/Selenium-0f172a?style=flat-square&logo=selenium&logoColor=34d399) |
+| **Languages & Tools** | ![C++](https://img.shields.io/badge/C++-0f172a?style=flat-square&logo=cplusplus&logoColor=34d399) ![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=34d399) ![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=34d399) ![PyCharm](https://img.shields.io/badge/PyCharm-0f172a?style=flat-square&logo=pycharm&logoColor=34d399) |
 
-| Degree / Qualification | Institute | Year |
-| :--- | :--- | :--- |
-| **BCA** (Bachelor of Computer Applications) | R.N.T Group of Colleges, Kapasan | 2023 – 2026 |
-| **Higher Secondary** (12th — Arts Stream) | PM SHRI Higher Secondary School, Kapasan | 2022 – 2023 |
-| **Secondary** (10th — 86%) | Secondary School, Kapasan | 2020 – 2021 |
+---
 
-<br>
+### 📂 Selected Projects
 
-## 🧰 Tech Stack
+| Project | What It Does | Stack | Repository |
+| :--- | :--- | :--- | :---: |
+| **CanFighter Healthcare** | AI-assisted cancer care web app with patient profiles, daily symptom logging, Gemini AI routine generation, emergency contacts & PDF reports. | `Django` `Gemini AI` `SQLite` `xhtml2pdf` | [View Code](https://github.com/Ravi-mali09/Canfighter-healthcare) |
+| **Weather Prediction** | Multi-target ML pipeline using Random Forest to forecast temperature, humidity, pressure, wind speed & rainfall with visualizations. | `Python` `Scikit-learn` `Pandas` `Matplotlib` | [View Code](https://github.com/Ravi-mali09/Weather-Prediction) |
+| **WhatsApp Bulk Message** | Desktop GUI tool automating WhatsApp Web text & media attachments with QR login and error logging. | `Python` `Tkinter` `Selenium` | [View Code](https://github.com/Ravi-mali09/WhatsApp-Bulk-Message) |
+| **Developer Portfolio** | Responsive personal website with dark/light mode, education timeline, certificates & resume download. | `HTML5` `CSS3` `JavaScript` `GitHub Pages` | [Code](https://github.com/Ravi-mali09/portfolio) · [Live](https://ravi-mali09.github.io/portfolio/) |
 
-<div align="left">
+---
 
-![Python](https://img.shields.io/badge/Python-0b1220?style=for-the-badge&logo=python&logoColor=7dd3fc)
-![Django](https://img.shields.io/badge/Django-0b1220?style=for-the-badge&logo=django&logoColor=7dd3fc)
-![JavaScript](https://img.shields.io/badge/JavaScript-0b1220?style=for-the-badge&logo=javascript&logoColor=7dd3fc)
-![HTML5](https://img.shields.io/badge/HTML5-0b1220?style=for-the-badge&logo=html5&logoColor=7dd3fc)
-![CSS3](https://img.shields.io/badge/CSS3-0b1220?style=for-the-badge&logo=css3&logoColor=7dd3fc)
-![C++](https://img.shields.io/badge/C++-0b1220?style=for-the-badge&logo=cplusplus&logoColor=7dd3fc)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0b1220?style=for-the-badge&logo=scikitlearn&logoColor=7dd3fc)
-![Pandas](https://img.shields.io/badge/Pandas-0b1220?style=for-the-badge&logo=pandas&logoColor=7dd3fc)
-![Selenium](https://img.shields.io/badge/Selenium-0b1220?style=for-the-badge&logo=selenium&logoColor=7dd3fc)
-![SQLite](https://img.shields.io/badge/SQLite-0b1220?style=for-the-badge&logo=sqlite&logoColor=7dd3fc)
-![Google Gemini](https://img.shields.io/badge/Gemini_API-0b1220?style=for-the-badge&logo=googlegemini&logoColor=7dd3fc)
-![Git](https://img.shields.io/badge/Git-0b1220?style=for-the-badge&logo=git&logoColor=7dd3fc)
-![GitHub](https://img.shields.io/badge/GitHub-0b1220?style=for-the-badge&logo=github&logoColor=7dd3fc)
+### 🎓 Education & Credentials
 
+- **Bachelor of Computer Applications (BCA)** — R.N.T Group of Colleges, Kapasan *(2023 – 2026)*
+- **Higher Secondary (12th)** — PM SHRI Higher Secondary School, Kapasan *(2022 – 2023)*
+- **Secondary (10th — 86%)** — Secondary School, Kapasan *(2020 – 2021)*
+- **Certificate:** Python Programming *(2026)*
+
+---
+
+### 📊 GitHub Metrics
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Ravi-mali09&show_icons=true&hide_border=true&bg_color=0f172a&title_color=34d399&icon_color=34d399&text_color=e2e8f0&include_all_commits=true" alt="Ravi Mali GitHub Stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ravi-mali09&layout=compact&hide_border=true&bg_color=0f172a&title_color=34d399&text_color=e2e8f0" alt="Top Languages" />
 </div>
 
-<br>
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :---: |
-| **CanFighter Healthcare** | AI-assisted cancer care platform with user profiles, daily health tracking, Gemini AI routines, emergency contacts & PDF reports. | `Python` `Django` `Gemini API` `SQLite` | [Repo](https://github.com/Ravi-mali09/Canfighter-healthcare) |
-| **Weather Prediction** | Machine learning model using Random Forest (Scikit-learn) to predict temperature, humidity, pressure, wind speed & rainfall. | `Python` `Scikit-learn` `Pandas` `Matplotlib` | [Repo](https://github.com/Ravi-mali09/Weather-Prediction) |
-| **WhatsApp Bulk Message** | Desktop GUI automation tool to send bulk WhatsApp Web text messages and media attachments with error capture. | `Python` `Tkinter` `Selenium` | [Repo](https://github.com/Ravi-mali09/WhatsApp-Bulk-Message) |
-| **Personal Portfolio** | Responsive portfolio website with dark/light theme toggle, education timeline, certificates & resume download. | `HTML5` `CSS3` `JavaScript` `GitHub Pages` | [Repo](https://github.com/Ravi-mali09/portfolio) · [Live](https://ravi-mali09.github.io/portfolio/) |
-
-<br>
-
-## 🤝 Let's Connect
-
-I am open to **internships, collaborations, and entry-level Python / Django / Frontend developer opportunities**. Feel free to reach out!
+---
 
 <div align="center">
 
-<p>
-  <a href="https://www.linkedin.com/in/ravi-mali-b0572933a">
-    <img src="https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge&logo=linkedin&logoColor=7dd3fc" alt="LinkedIn" />
-  </a>
-  <a href="mailto:rssainikapasan969@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0b1220?style=for-the-badge&logo=gmail&logoColor=7dd3fc" alt="Email" />
-  </a>
-  <a href="https://ravi-mali09.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-0b1220?style=for-the-badge&logo=githubpages&logoColor=7dd3fc" alt="Portfolio" />
-  </a>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:0b1220&height=140&section=footer&animation=twinkling" alt="footer" />
+Open to **Python / Django / Frontend Internships & Entry-Level Developer Roles**.  
+🌐 [ravi-mali09.github.io/portfolio](https://ravi-mali09.github.io/portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/ravi-mali-b0572933a) · 📧 [rssainikapasan969@gmail.com](mailto:rssainikapasan969@gmail.com)
 
 </div>
